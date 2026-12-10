@@ -226,7 +226,7 @@ export const galleryImages: GalleryImage[] = [
     specs: {
       material: {
         shaft: "1913 黒　ジュラシャフト",
-        fletching: "ゴマ符 青",
+        fletching: "黒鷲染め抜き 蛍",
         paper: "F710 糸",
         furubiki: "L001_金",
         featherProcess: "無し",
